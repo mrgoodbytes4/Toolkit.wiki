@@ -1,0 +1,1 @@
+Resources, helpful hints and snippets for building projects with JavaScript
