@@ -1,1 +1,1 @@
-# Welcome to the Toolkit wiki!
+Welcome to the Toolkit wiki!
